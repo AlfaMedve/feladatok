@@ -1,0 +1,8 @@
+C:\Users\tanulo\Documents\TSL\CSJ\fejlesztettKalkulator\fejlesztettKalkulator\bin\Debug\fejlesztettKalkulator.exe.config
+C:\Users\tanulo\Documents\TSL\CSJ\fejlesztettKalkulator\fejlesztettKalkulator\bin\Debug\fejlesztettKalkulator.exe
+C:\Users\tanulo\Documents\TSL\CSJ\fejlesztettKalkulator\fejlesztettKalkulator\bin\Debug\fejlesztettKalkulator.pdb
+C:\Users\tanulo\Documents\TSL\CSJ\fejlesztettKalkulator\fejlesztettKalkulator\obj\Debug\fejlesztettKalkulator.csproj.AssemblyReference.cache
+C:\Users\tanulo\Documents\TSL\CSJ\fejlesztettKalkulator\fejlesztettKalkulator\obj\Debug\fejlesztettKalkulator.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Documents\TSL\CSJ\fejlesztettKalkulator\fejlesztettKalkulator\obj\Debug\fejlesztettKalkulator.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Documents\TSL\CSJ\fejlesztettKalkulator\fejlesztettKalkulator\obj\Debug\fejlesztettKalkulator.exe
+C:\Users\tanulo\Documents\TSL\CSJ\fejlesztettKalkulator\fejlesztettKalkulator\obj\Debug\fejlesztettKalkulator.pdb

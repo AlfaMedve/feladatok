@@ -1,0 +1,8 @@
+C:\Users\tanulo\Documents\TSL\CSJ\eletmodprofilKalkulator\eletmodprofilKalkulator\bin\Debug\eletmodprofilKalkulator.exe.config
+C:\Users\tanulo\Documents\TSL\CSJ\eletmodprofilKalkulator\eletmodprofilKalkulator\bin\Debug\eletmodprofilKalkulator.exe
+C:\Users\tanulo\Documents\TSL\CSJ\eletmodprofilKalkulator\eletmodprofilKalkulator\bin\Debug\eletmodprofilKalkulator.pdb
+C:\Users\tanulo\Documents\TSL\CSJ\eletmodprofilKalkulator\eletmodprofilKalkulator\obj\Debug\eletmodprofilKalkulator.csproj.AssemblyReference.cache
+C:\Users\tanulo\Documents\TSL\CSJ\eletmodprofilKalkulator\eletmodprofilKalkulator\obj\Debug\eletmodprofilKalkulator.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Documents\TSL\CSJ\eletmodprofilKalkulator\eletmodprofilKalkulator\obj\Debug\eletmodprofilKalkulator.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Documents\TSL\CSJ\eletmodprofilKalkulator\eletmodprofilKalkulator\obj\Debug\eletmodprofilKalkulator.exe
+C:\Users\tanulo\Documents\TSL\CSJ\eletmodprofilKalkulator\eletmodprofilKalkulator\obj\Debug\eletmodprofilKalkulator.pdb

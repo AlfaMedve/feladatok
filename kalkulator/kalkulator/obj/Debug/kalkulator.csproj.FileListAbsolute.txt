@@ -1,0 +1,8 @@
+C:\Users\tanulo\Documents\TSL\CSJ\kalkulator\kalkulator\bin\Debug\kalkulator.exe.config
+C:\Users\tanulo\Documents\TSL\CSJ\kalkulator\kalkulator\bin\Debug\kalkulator.exe
+C:\Users\tanulo\Documents\TSL\CSJ\kalkulator\kalkulator\bin\Debug\kalkulator.pdb
+C:\Users\tanulo\Documents\TSL\CSJ\kalkulator\kalkulator\obj\Debug\kalkulator.csproj.AssemblyReference.cache
+C:\Users\tanulo\Documents\TSL\CSJ\kalkulator\kalkulator\obj\Debug\kalkulator.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Documents\TSL\CSJ\kalkulator\kalkulator\obj\Debug\kalkulator.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Documents\TSL\CSJ\kalkulator\kalkulator\obj\Debug\kalkulator.exe
+C:\Users\tanulo\Documents\TSL\CSJ\kalkulator\kalkulator\obj\Debug\kalkulator.pdb

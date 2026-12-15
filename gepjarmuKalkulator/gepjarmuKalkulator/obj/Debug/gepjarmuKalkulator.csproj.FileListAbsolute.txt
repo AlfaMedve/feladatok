@@ -1,0 +1,8 @@
+C:\Users\tanulo\Documents\TSL\CSJ\gepjarmuKalkulator\gepjarmuKalkulator\bin\Debug\gepjarmuKalkulator.exe.config
+C:\Users\tanulo\Documents\TSL\CSJ\gepjarmuKalkulator\gepjarmuKalkulator\bin\Debug\gepjarmuKalkulator.exe
+C:\Users\tanulo\Documents\TSL\CSJ\gepjarmuKalkulator\gepjarmuKalkulator\bin\Debug\gepjarmuKalkulator.pdb
+C:\Users\tanulo\Documents\TSL\CSJ\gepjarmuKalkulator\gepjarmuKalkulator\obj\Debug\gepjarmuKalkulator.csproj.AssemblyReference.cache
+C:\Users\tanulo\Documents\TSL\CSJ\gepjarmuKalkulator\gepjarmuKalkulator\obj\Debug\gepjarmuKalkulator.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Documents\TSL\CSJ\gepjarmuKalkulator\gepjarmuKalkulator\obj\Debug\gepjarmuKalkulator.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Documents\TSL\CSJ\gepjarmuKalkulator\gepjarmuKalkulator\obj\Debug\gepjarmuKalkulator.exe
+C:\Users\tanulo\Documents\TSL\CSJ\gepjarmuKalkulator\gepjarmuKalkulator\obj\Debug\gepjarmuKalkulator.pdb
